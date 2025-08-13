@@ -1,0 +1,29 @@
+run_name: baseline_tfidf
+seed: 42
+data:
+  csv_path: data/sample.csv
+  text_col: text
+  labels:
+    fake: label_fake
+    clickbait: label_clickbait
+    stance: label_stance
+    bias: label_bias
+  train_size: 0.8
+  stratify: fake
+features:
+  use_tfidf: true
+  use_sentiment: true
+  use_entities: false
+  use_readability: true
+  tfidf:
+    max_features: 20000
+    ngram_range: [1,2]
+models:
+  type: sklearn_multitask  # alternatives: pytorch_multitask, bilstm_glove
+  sklearn:
+    estimator: logistic   # logistic | linear_svm
+training:
+  max_iter: 200
+eval:
+  metrics: [f1, roc_auc, confusion_matrix]
+output_dir: runs

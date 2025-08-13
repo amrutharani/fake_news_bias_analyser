@@ -1,0 +1,9 @@
+text,label_fake,label_clickbait,label_stance,label_bias
+"Breaking: Scientists discover water on Mars again",0,1,discuss,center
+"Shocking! You won't believe what this politician did",1,1,against,left
+"Government announces new education policy",0,0,favor,center
+"Experts claim coffee cures all diseases",1,0,discuss,right
+"Local team wins championship after dramatic final",0,0,unrelated,center
+"Study shows vaccines cause autism (debunked)",1,1,against,right
+"Opinion: Why renewable energy is the only future",0,0,favor,left
+"Click here to find out how to get rich quickly",1,1,unrelated,right
